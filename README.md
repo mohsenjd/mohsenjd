@@ -9,7 +9,7 @@ the behaviour that compiles fine, passes review, and then surprises you in produ
 - [Hibernate N+1: A Page of 20 Books, 21 Queries, and Fixes That Backfire](https://blog.coffeecoded.dev/tech/hibernate-n-plus-one/)
 - [Virtual Threads: 5 Surprises Before You Flip the Switch](https://blog.coffeecoded.dev/tech/virtual-threads-surprises/)
 
-**Building:** [payment-polling-temporal](https://github.com/mohsenjd/payment-polling-temporal), tracking payments at a
+**Building (private):** payment-polling-temporal, tracking payments at a
 provider that has no webhooks, with durable [Temporal](https://temporal.io) workflows in Spring Boot. It covers
 idempotent submission, crash recovery, a bulk "changed since" mode that cut provider calls by about 80 %, and
 tests against real Postgres.
