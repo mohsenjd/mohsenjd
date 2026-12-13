@@ -14,4 +14,8 @@ provider that has no webhooks, with durable [Temporal](https://temporal.io) work
 idempotent submission, crash recovery, a bulk "changed since" mode that cut provider calls by about 80 %, and
 tests against real Postgres.
 
+**Also building (private for now):** a real-time payment reconciliation engine that matches merchant orders, PSP
+transactions, payouts and bank lines across providers, and turns whatever doesn't match into explained,
+self-resolving breaks. Spring Boot core, Python parsers, and a shared contract both sides are tested against.
+
 **Usually working with:** Java · Spring Boot · PostgreSQL · Hibernate/JPA · Temporal · Docker · Testcontainers
